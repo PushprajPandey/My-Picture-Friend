@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🌟 My Picture Friend</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <!-- ═══ Landing / Upload Screen ═══ -->
+  <div id="screen-start" class="screen active">
+    <div class="start-content">
+      <h1 class="title bounce">🌟 My Picture Friend 🌟</h1>
+      <p class="subtitle">Show me a picture and let's talk about it!</p>
+
+      <div class="upload-area" id="upload-area">
+        <div class="upload-icon">🖼️</div>
+        <p>Tap here or drop an image!</p>
+        <input type="file" id="file-input" accept="image/*" hidden />
+      </div>
+
+      <div id="preview-wrap" class="preview-wrap hidden">
+        <img id="preview-img" alt="Your picture" />
+        <button id="btn-start" class="btn-primary">Let's Talk! 🎤</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ Conversation Screen ═══ -->
+  <div id="screen-chat" class="screen">
+    <div class="chat-layout">
+
+      <!-- Image Panel -->
+      <div class="image-panel">
+        <div class="image-frame" id="image-frame">
+          <img id="chat-image" alt="Picture we're talking about" />
+          <div class="star-overlay hidden" id="star-overlay">⭐</div>
+          <div class="highlight-overlay hidden" id="highlight-overlay"></div>
+        </div>
+      </div>
+
+      <!-- Conversation Panel -->
+      <div class="conv-panel">
+        <div class="conv-header">
+          <span class="companion-name">🧸 Buddy</span>
+          <span class="status-dot" id="status-dot"></span>
+          <span class="status-text" id="status-text">Starting…</span>
+        </div>
+
+        <div class="messages" id="messages"></div>
+
+        <!-- Always-on mic indicator (no button needed) -->
+        <div class="mic-bar">
+          <div class="mic-indicator active" id="mic-indicator">
+            <span class="mic-icon">🎤</span>
+            <span class="mic-label">Listening…</span>
+            <div class="mic-waves">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Stars Container -->
+  <div id="stars-container" class="stars-container"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
